@@ -1,0 +1,16 @@
+﻿# ========================================================================
+# FORBLOOD SENTIENT NPCs v2.0 - LIVING WORLD EDITION
+# Developed by TWX Studios (AHMED__TWX)
+# ========================================================================
+
+ai:
+  provider-url: "https://openrouter.ai"
+  api-key: "PUT_YOUR_FREE_API_KEY_HERE"
+  model: "mistralai/mistral-7b-instruct:free"
+
+settings:
+  max-memory-messages: 10
+  look-at-players: true
+  allow-ai-bartering: true
+  base-reward-diamonds: 3
+  base-reward-xp: 200

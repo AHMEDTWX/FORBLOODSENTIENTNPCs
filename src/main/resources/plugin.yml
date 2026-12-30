@@ -1,0 +1,17 @@
+﻿name: ForbloodSentientNPCs
+version: 2.0.0
+main: com.twxstudios.npcs.ForbloodSentientNPCs
+api-version: '1.18'
+author: AHMED__TWX (TWX Studios)
+description: Living AI NPCs with Persistent Memory, Affinity Moods, Dynamic Quests & AI Bartering
+commands:
+  snpc:
+    description: Manage Sentient AI NPCs
+    aliases: [npcai, sentientnpc]
+    permission: snpc.admin
+  quest:
+    description: View your active AI NPC quest
+permissions:
+  snpc.admin:
+    description: Full admin control over Sentient NPCs
+    default: op
